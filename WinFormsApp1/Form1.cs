@@ -32,5 +32,10 @@ namespace WinFormsApp1
             lblDurum.Text = "Kayıt: AÇIK";
             lblDurum.ForeColor = Color.Green;
         }
+
+        private void btnTemizle_Click(object sender, EventArgs e)
+        {
+            lstKayitlar.Items.Clear();
+        }
     }
 }
