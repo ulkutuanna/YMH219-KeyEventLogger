@@ -28,12 +28,96 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            lstKayitlar = new ListBox();
+            btnBaslat = new Button();
+            btnDurdur = new Button();
+            btnTemizle = new Button();
+            btnKaydet = new Button();
+            lblDurum = new Label();
+            SuspendLayout();
+            // 
+            // lstKayitlar
+            // 
+            lstKayitlar.FormattingEnabled = true;
+            lstKayitlar.Location = new Point(648, 349);
+            lstKayitlar.Name = "lstKayitlar";
+            lstKayitlar.Size = new Size(150, 104);
+            lstKayitlar.TabIndex = 0;
+            // 
+            // btnBaslat
+            // 
+            btnBaslat.Location = new Point(198, 199);
+            btnBaslat.Name = "btnBaslat";
+            btnBaslat.Size = new Size(94, 29);
+            btnBaslat.TabIndex = 1;
+            btnBaslat.Text = "Başlat";
+            btnBaslat.UseVisualStyleBackColor = true;
+            // 
+            // btnDurdur
+            // 
+            btnDurdur.Enabled = false;
+            btnDurdur.Location = new Point(298, 199);
+            btnDurdur.Name = "btnDurdur";
+            btnDurdur.Size = new Size(94, 29);
+            btnDurdur.TabIndex = 2;
+            btnDurdur.Text = "Durdur";
+            btnDurdur.UseVisualStyleBackColor = true;
+            btnDurdur.Click += btnDurdur_Click;
+            // 
+            // btnTemizle
+            // 
+            btnTemizle.Location = new Point(398, 199);
+            btnTemizle.Name = "btnTemizle";
+            btnTemizle.Size = new Size(94, 29);
+            btnTemizle.TabIndex = 3;
+            btnTemizle.Text = "Temizle";
+            btnTemizle.UseVisualStyleBackColor = true;
+            // 
+            // btnKaydet
+            // 
+            btnKaydet.Location = new Point(498, 199);
+            btnKaydet.Name = "btnKaydet";
+            btnKaydet.Size = new Size(94, 29);
+            btnKaydet.TabIndex = 4;
+            btnKaydet.Text = "Kaydet (.txt)";
+            btnKaydet.UseVisualStyleBackColor = true;
+            // 
+            // lblDurum
+            // 
+            lblDurum.AutoSize = true;
+            lblDurum.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 162);
+            lblDurum.ForeColor = Color.Red;
+            lblDurum.Location = new Point(0, 0);
+            lblDurum.Name = "lblDurum";
+            lblDurum.Size = new Size(160, 31);
+            lblDurum.TabIndex = 5;
+            lblDurum.Text = "Kayıt: KAPALI";
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Text = "Form1";
+            Controls.Add(lblDurum);
+            Controls.Add(btnKaydet);
+            Controls.Add(btnTemizle);
+            Controls.Add(btnDurdur);
+            Controls.Add(btnBaslat);
+            Controls.Add(lstKayitlar);
+            KeyPreview = true;
+            Name = "Form1";
+            Text = "Key Event Logger";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private ListBox lstKayitlar;
+        private Button btnBaslat;
+        private Button btnDurdur;
+        private Button btnTemizle;
+        private Button btnKaydet;
+        private Label lblDurum;
     }
 }
