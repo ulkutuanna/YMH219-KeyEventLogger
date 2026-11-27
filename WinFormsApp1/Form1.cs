@@ -37,5 +37,43 @@ namespace WinFormsApp1
         {
             lstKayitlar.Items.Clear();
         }
+
+        private void btnKaydet_Click(object sender, EventArgs e)
+        {
+            if (lstKayitlar.Items.Count == 0)
+            {
+                MessageBox.Show("Kaydedilecek kayıt yok.", "Uyarı",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            using (SaveFileDialog dialog = new SaveFileDialog())
+            {
+                dialog.Filter = "Metin dosyası (*.txt)|*.txt";
+                dialog.FileName = "tus_kayitlari.txt";
+
+                if (dialog.ShowDialog() == DialogResult.OK)
+                {
+                    try
+                    {
+                        List<string> satirlar = new List<string>();
+                        foreach (var oge in lstKayitlar.Items)
+                        {
+                            satirlar.Add(oge.ToString());
+                        }
+
+                        File.WriteAllLines(dialog.FileName, satirlar);
+
+                        MessageBox.Show("Kayıtlar dosyaya kaydedildi.", "Başarılı",
+                            MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show("Dosya kaydedilemedi: " + ex.Message, "Hata",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+                }
+            }
+        }
     }
 }

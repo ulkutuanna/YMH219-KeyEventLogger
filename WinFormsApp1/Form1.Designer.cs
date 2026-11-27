@@ -83,6 +83,7 @@
             btnKaydet.TabIndex = 4;
             btnKaydet.Text = "Kaydet (.txt)";
             btnKaydet.UseVisualStyleBackColor = true;
+            btnKaydet.Click += btnKaydet_Click;
             // 
             // lblDurum
             // 
