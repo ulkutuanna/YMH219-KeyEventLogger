@@ -39,14 +39,15 @@
             // lstKayitlar
             // 
             lstKayitlar.FormattingEnabled = true;
-            lstKayitlar.Location = new Point(648, 349);
+            lstKayitlar.Location = new Point(12, 60);
             lstKayitlar.Name = "lstKayitlar";
-            lstKayitlar.Size = new Size(150, 104);
+            lstKayitlar.Size = new Size(560, 164);
             lstKayitlar.TabIndex = 0;
+            lstKayitlar.SelectedIndexChanged += lstKayitlar_SelectedIndexChanged;
             // 
             // btnBaslat
             // 
-            btnBaslat.Location = new Point(198, 199);
+            btnBaslat.Location = new Point(12, 245);
             btnBaslat.Name = "btnBaslat";
             btnBaslat.Size = new Size(94, 29);
             btnBaslat.TabIndex = 1;
@@ -57,7 +58,7 @@
             // btnDurdur
             // 
             btnDurdur.Enabled = false;
-            btnDurdur.Location = new Point(298, 199);
+            btnDurdur.Location = new Point(120, 245);
             btnDurdur.Name = "btnDurdur";
             btnDurdur.Size = new Size(94, 29);
             btnDurdur.TabIndex = 2;
@@ -67,7 +68,7 @@
             // 
             // btnTemizle
             // 
-            btnTemizle.Location = new Point(398, 199);
+            btnTemizle.Location = new Point(228, 245);
             btnTemizle.Name = "btnTemizle";
             btnTemizle.Size = new Size(94, 29);
             btnTemizle.TabIndex = 3;
@@ -77,7 +78,7 @@
             // 
             // btnKaydet
             // 
-            btnKaydet.Location = new Point(498, 199);
+            btnKaydet.Location = new Point(336, 245);
             btnKaydet.Name = "btnKaydet";
             btnKaydet.Size = new Size(94, 29);
             btnKaydet.TabIndex = 4;
