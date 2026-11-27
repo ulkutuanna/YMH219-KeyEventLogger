@@ -52,6 +52,7 @@
             btnBaslat.TabIndex = 1;
             btnBaslat.Text = "Başlat";
             btnBaslat.UseVisualStyleBackColor = true;
+            btnBaslat.Click += btnBaslat_Click;
             // 
             // btnDurdur
             // 
